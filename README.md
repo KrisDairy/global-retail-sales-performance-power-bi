@@ -1,14 +1,10 @@
 # Global Retail Sales Performance & Regional Growth Analysis
 
-An end-to-end business intelligence project developed with Microsoft Power BI as part of the E1X Academy Data Analytics programme.
+An end-to-end business intelligence project developed with Microsoft Power BI for E1X Academy.
 
 ## Project Overview
 
-This project investigates retail sales performance across 12 stores and four regions from 2023 to 2025.
-
-The analysis explores revenue trends, store performance, product categories, customer purchasing behaviour, seasonality, and regional growth opportunities.
-
-The objective was to transform raw retail data into actionable business insights that support performance monitoring and strategic decision-making.
+Global Retail's leadership needed one trusted view of sales performance across 12 stores in four regions, ahead of next year's budget planning. This project turns three years of transactions (January 2023 to December 2025, 18,000 cleaned records) into a Power BI dashboard that answers six business questions.
 
 ## Business Problem
 
