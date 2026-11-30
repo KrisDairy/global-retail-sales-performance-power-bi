@@ -58,6 +58,8 @@ The dashboard contains four main analytical pages:
 [View the interactive Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiMjc2NTAzNTUtMjg2NC00MzRjLWI1NTItMzcyOTdmNTk0ZGIzIiwidCI6ImI3ZmE1MTQ0LTY0YzUtNDllZS1hMmU1LTBjYmYzNmQ2OTQ3OCIsImMiOjh9)
 
 ## Explore the Project
+
+- [Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMjc2NTAzNTUtMjg2NC00MzRjLWI1NTItMzcyOTdmNTk0ZGIzIiwidCI6ImI3ZmE1MTQ0LTY0YzUtNDllZS1hMmU1LTBjYmYzNmQ2OTQ3OCIsImMiOjh9)
 - [Video Walkthrough (YouTube)](https://youtu.be/AqeNvYJMooU?si=Ijh5iro_iOHVyg_l)
 - [Medium Article](https://medium.com/@chriseyo77/beyond-the-revenue-decline-uncovering-retail-performance-and-regional-growth-opportunities-with-2b9851b1314a)
 
